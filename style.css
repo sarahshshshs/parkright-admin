@@ -1,0 +1,68 @@
+.nav-tab {
+    padding: 16px 4px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748B;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+.nav-tab.active {
+    color: #1D61FF;
+    border-bottom: 2px solid #1D61FF;
+}
+.stat-box {
+    background: white;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.detail-header {
+    background-color: #1D61FF;
+    color: white;
+    padding: 16px 24px;
+}
+/* Skeleton Loader */
+.skeleton-card {
+    height: 80px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+}
+.skeleton-card::after {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+    animation: shimmer 1.5s infinite;
+}
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+/* Quick Actions Cards */
+.action-card {
+    border: 1px solid transparent;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    transition: all 0.2s ease-out;
+}
+
+.action-card:hover {
+    box-shadow: 0 4px 12px rgba(29, 97, 255, 0.1);
+    transform: translateY(-2px);
+}
